@@ -1,0 +1,17 @@
+『Praatで学ぶ音声研究の方法』実習データ 利用条件
+
+Copyright (c) 2026 石原健 / 語音出版
+
+このZIPに含まれる合成音声・TextGrid・表データは、クリエイティブ・コモンズ 表示 4.0 国際
+（CC BY 4.0）ライセンスで提供します。クレジットを表示すれば、商用を含め、自由に複製・改変・
+再配布できます。
+
+クレジットの例
+  石原健『Praatで学ぶ音声研究の方法——測定・自動化・コーパス分析』（語音出版、2026年）付属データ
+
+ライセンスの概要：https://creativecommons.org/licenses/by/4.0/deed.ja
+ライセンスの全文：https://creativecommons.org/licenses/by/4.0/legalcode.ja
+
+音声はすべて、Praat（GNU General Public License version 3以降）が内蔵する音声合成機能
+（eSpeak系のSpeechSynthesizer、KlattGrid、PSOLA再合成）で生成したものです。
+実際の話者の録音や参加者データは含みません。

@@ -1,5 +1,10 @@
 # 実験音韻論の方法 — Notebook
 
+**第2版の付属教材**は [Notebook 16本](notebooks/) と
+[第2版の固定版 v2.0.0](https://github.com/labphonlab/jikken-onin-ron-support/releases/tag/v2.0.0) にあります。
+第8章の [PsychoPy実習](labs/psychopy_trial/README.md) は、コード・合成音・音声の利用条件を同梱しています。
+[第1版の固定版](https://github.com/labphonlab/jikken-onin-ron-support/releases/tag/v1.0.1) も利用できます。
+
 [![Validate public package](https://github.com/labphonlab/jikken-onin-ron-support/actions/workflows/validate.yml/badge.svg)](https://github.com/labphonlab/jikken-onin-ron-support/actions/workflows/validate.yml)
 [![Release](https://img.shields.io/github/v/release/labphonlab/jikken-onin-ron-support)](https://github.com/labphonlab/jikken-onin-ron-support/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
